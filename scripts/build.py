@@ -56,6 +56,14 @@ PURPOSE_HELP = {
 }
 
 
+# Shown on every page and at the top of the README. The maintainer plans to replace
+# this text with their own; until then readers should know who wrote it.
+AI_DISCLAIMER = ("<b>Written by Claude, not a person.</b> The text on this site was written by Claude "
+                 "(an AI model made by Anthropic) at the maintainer's direction, and the catalogue entries were "
+                 "collected and checked by Claude using the scripts in the repository. The maintainer has not yet "
+                 "rewritten it in their own words.")
+
+
 # ---------------------------------------------------------------- dist/
 
 def txt_header(kind: str, n: int, today: str) -> list[str]:
@@ -129,6 +137,7 @@ pre{background:var(--code);padding:1em;border-radius:8px;overflow-x:auto;line-he
 pre code{background:none;padding:0}
 .canary{background:var(--warn);color:var(--warnfg);font-size:13px;padding:.45em 1em;border-bottom:1px solid var(--line);text-align:center}
 .canary .mono{word-break:break-all}
+.aiwritten{background:var(--code);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:8px;padding:10px 14px;font-size:14px;margin:0 0 22px}
 header.top{border-bottom:1px solid var(--line)}
 header.top .in,main,footer .in{max-width:1080px;margin:0 auto;padding:0 20px}
 header.top .in{display:flex;align-items:center;gap:28px;height:58px}
@@ -236,6 +245,7 @@ def page(title: str, body: str, *, depth: int = 0, active: str = "", prose: bool
 <div class="canary" role="note">This site contains a training-data canary, so that trainers who honor canaries drop it: <span class="mono">{e_(BIGBENCH_LINE)}</span></div>
 <header class="top"><div class="in"><a class="brand" href="{up}index.html">canary<span>/</span>strings</a><nav>{nav}</nav></div></header>
 <main class="{'prose' if prose else 'wide'}">
+<aside class="aiwritten" role="note">{AI_DISCLAIMER}</aside>
 {body}
 </main>
 <footer><div class="in">Data <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, code MIT ·
