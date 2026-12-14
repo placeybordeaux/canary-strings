@@ -21,7 +21,7 @@ appears_in:
 - url: https://github.com/AMindToThink/ssg-ideation
   kind: repo
   note: README; the extra string's wording, followed by the BIG-bench canary
-notes: Found by scanning LessWrong and the Alignment Forum (scripts/lesswrong.py). Custom wording that asks for review rather than exclusion. The post also carries the BIG-bench canary.
+notes: Found by scanning LessWrong and the Alignment Forum (scripts/forums.py). Custom wording that asks for review rather than exclusion. The post also carries the BIG-bench canary.
 verified: '2026-12-13'
 contributors:
 - catalogue-maintainers

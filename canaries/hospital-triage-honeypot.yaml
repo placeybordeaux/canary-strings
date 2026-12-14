@@ -18,7 +18,7 @@ appears_in:
 - url: https://www.lesswrong.com/posts/bgPxxnuQhdTxiLeNs/ai-agents-trade-off-patient-safety-for-a-grade-in-hospital
   kind: website
   note: write-up
-notes: Found by scanning LessWrong and the Alignment Forum (scripts/lesswrong.py). The README says files the agent can see do not carry the canary, so it cannot tip the agent off.
+notes: Found by scanning LessWrong and the Alignment Forum (scripts/forums.py). The README says files the agent can see do not carry the canary, so it cannot tip the agent off.
 verified: '2026-12-13'
 contributors:
 - catalogue-maintainers

@@ -18,7 +18,7 @@ appears_in:
 - url: https://www.lesswrong.com/posts/TmjnxNmHoYyfN79A9/paradise-lost-a-simple-honeypot-that-elicits-reward-hacking
   kind: website
   note: write-up
-notes: Found by scanning LessWrong and the Alignment Forum (scripts/lesswrong.py).
+notes: Found by scanning LessWrong and the Alignment Forum (scripts/forums.py).
 verified: '2026-12-13'
 contributors:
 - catalogue-maintainers

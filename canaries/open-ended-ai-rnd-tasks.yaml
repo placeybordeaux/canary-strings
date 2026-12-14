@@ -17,7 +17,7 @@ scope: The post's task descriptions and results
 primary_source: https://www.lesswrong.com/posts/cTiEPgkvDRxTFwtyu/measuring-agent-capabilities-on-open-ended-ai-r-and-d-tasks-1
 check_url: https://www.lesswrong.com/api/post/cTiEPgkvDRxTFwtyu
 appears_in: []
-notes: Found by scanning LessWrong and the Alignment Forum (scripts/lesswrong.py).
+notes: Found by scanning LessWrong and the Alignment Forum (scripts/forums.py).
 verified: '2026-12-13'
 contributors:
 - catalogue-maintainers

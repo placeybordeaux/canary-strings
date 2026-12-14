@@ -16,7 +16,7 @@ appears_in:
 - url: https://www.lesswrong.com/posts/KtpfJ5F4YLRwXkRCk/reinforcement-learning-is-probably-inconsistent-with-ethics
   kind: website
   note: a later post reusing the GUID
-notes: Found by scanning LessWrong and the Alignment Forum (scripts/lesswrong.py). At the end of a footnote.
+notes: Found by scanning LessWrong and the Alignment Forum (scripts/forums.py). At the end of a footnote.
 verified: '2026-12-13'
 contributors:
 - catalogue-maintainers

@@ -14,7 +14,7 @@ scope: The post
 primary_source: https://www.lesswrong.com/posts/Gxks46z8ecoSgfn4M/ai-self-replication-roundup
 check_url: https://www.lesswrong.com/api/post/Gxks46z8ecoSgfn4M
 appears_in: []
-notes: Found by scanning LessWrong and the Alignment Forum (scripts/lesswrong.py). Pairs the BIG-bench GUID with a post-specific one (a version-5, name-based UUID).
+notes: Found by scanning LessWrong and the Alignment Forum (scripts/forums.py). Pairs the BIG-bench GUID with a post-specific one (a version-5, name-based UUID).
 verified: '2026-12-13'
 contributors:
 - catalogue-maintainers

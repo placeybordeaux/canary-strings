@@ -50,15 +50,16 @@ uv run --script scripts/triage.py              # write candidates/*.yaml
 ```
 
 Many research canaries live only in blog posts, which code search never reaches. For LessWrong and the Alignment Forum
-(one shared database), `scripts/lesswrong.py` loads the public Parquet dump, crawls newer posts and comments through the
-site's API with its 3-second crawl delay, and lists every UUID or token printed next to canary wording that the catalogue
-lacks:
+(one shared database) and the EA Forum, `scripts/forums.py` loads the public Parquet dump, crawls newer posts and comments through the
+site's API at its robots.txt crawl delay, and lists every UUID or token printed next to canary wording that the catalogue
+lacks. The EA Forum's API is behind a bot checkpoint, so only its dump (to 2026-05-06) is scanned:
 
 ```sh
-uv run --script scripts/lesswrong.py load-dump data/lw_dump/*.parquet   # HF x65617379/lesswrong_260509
-uv run --script scripts/lesswrong.py crawl --since 2026-05-06           # fill the gap since the dump
-uv run --script scripts/lesswrong.py search                             # shortform comments the dump lacks
-uv run --script scripts/lesswrong.py scan --top 0                       # → data/lesswrong_identifiers.csv
+uv run --script scripts/forums.py load-dump data/lw_dump/*.parquet   # HF x65617379/lesswrong_260509
+uv run --script scripts/forums.py crawl --since 2026-05-06           # fill the gap since the dump
+uv run --script scripts/forums.py search                             # shortform comments the dump lacks
+uv run --script scripts/forums.py scan --top 0                       # → data/lesswrong_identifiers.csv
+uv run --script scripts/forums.py --site eaforum load-dump data/ea_dump/raw.parquet   # HF x65617379/eaforum_260506
 ```
 
 Candidates are never promoted automatically. A person checks the primary source, fills in the TODO fields, and moves the

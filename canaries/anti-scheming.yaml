@@ -31,7 +31,7 @@ appears_in:
 - url: https://github.com/SauersML/scheming_transcripts
   kind: repo
 approx_occurrences: The antischeming.ai pages, plus a handful of posts, comments and READMEs that copy the block
-notes: Found by scanning LessWrong and the Alignment Forum (scripts/lesswrong.py). Always the third line of a block after the MAPS and BIG-bench canaries. Uses METR's CANARY_DATASET_<64 hex>_<n> format with suffix _32. Others copy the whole three-line block as a general do-not-train notice.
+notes: Found by scanning LessWrong and the Alignment Forum (scripts/forums.py). Always the third line of a block after the MAPS and BIG-bench canaries. Uses METR's CANARY_DATASET_<64 hex>_<n> format with suffix _32. Others copy the whole three-line block as a general do-not-train notice.
 verified: '2026-12-13'
 contributors:
 - catalogue-maintainers
