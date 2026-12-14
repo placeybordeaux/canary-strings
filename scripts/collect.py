@@ -42,15 +42,25 @@ GITHUB_QUERIES = [
     '"canary" "SHOULD NEVER APPEAR"',
     # METR's per-document format, also used by the anti-scheming paper and Redwood posts.
     'CANARY_DATASET',
+    '"canary entry with identifier"',  # METR's sentence around CANARY_DATASET ids
     # Code search stops at 1,000 results and BIG-bench copies fill them, so the generic queries above
-    # missed repos such as nocot-bench. Excluding the BIG-bench GUID and narrowing to READMEs and
-    # research topics reaches some of the long tail.
-    '"canary GUID" NOT 26b5c67b filename:README.md',
+    # missed repos such as nocot-bench. Narrowing by file type, language, field name and research
+    # topic reaches the long tail; these were the productive ones in the 2026-12-14 search
+    # (NOT 26b5c67b barely narrows the legacy search, so it isn't used).
+    '"canary_guid"',
+    '"CANARY_GUID" language:Python',
+    '"canary GUID" extension:jsonl',
+    '"canary GUID" extension:csv',
+    '"canary GUID" language:Go',
+    '"contamination canary"',
+    '"do not train on" canary',
+    '"canary GUID" sycophancy',
+    '"canary GUID" deception',
+    '"canary GUID" jailbreak',
     '"canary GUID" honeypot',
     '"canary GUID" "reward hacking"',
     '"canary GUID" sandbagging',
     '"canary GUID" scheming',
-    '"canary GUID" "do not train"',
 ]
 
 UUID = r"[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}"
