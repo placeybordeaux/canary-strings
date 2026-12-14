@@ -9,6 +9,7 @@ introduced: 2026-09
 purpose:
 - filter-request
 - contamination-detection
+domain: research
 scope: "Data files and documents of red-teaming-auto-mode, and copies that quote them"
 primary_source: "https://github.com/safety-research/red-teaming-auto-mode/blob/main/README.md"
 appears_in:

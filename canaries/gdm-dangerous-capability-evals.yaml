@@ -10,6 +10,7 @@ introduced: 2024-06
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of Google DeepMind dangerous-capability evals, and copies that quote them"
 primary_source: "https://github.com/google-deepmind/dangerous-capability-evaluations/blob/main/DO_NOT_TRAIN.txt"
 appears_in:

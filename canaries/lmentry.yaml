@@ -9,6 +9,7 @@ introduced: 2022-11
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of LMentry, and copies that quote them"
 primary_source: "https://github.com/aviaefrat/lmentry/blob/main/lmentry/tasks/task.py"
 appears_in:

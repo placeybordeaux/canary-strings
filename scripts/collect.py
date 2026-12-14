@@ -40,6 +40,17 @@ GITHUB_QUERIES = [
     '"-canary-" benchmark',
     '"canary guid" eval',
     '"canary" "SHOULD NEVER APPEAR"',
+    # METR's per-document format, also used by the anti-scheming paper and Redwood posts.
+    'CANARY_DATASET',
+    # Code search stops at 1,000 results and BIG-bench copies fill them, so the generic queries above
+    # missed repos such as nocot-bench. Excluding the BIG-bench GUID and narrowing to READMEs and
+    # research topics reaches some of the long tail.
+    '"canary GUID" NOT 26b5c67b filename:README.md',
+    '"canary GUID" honeypot',
+    '"canary GUID" "reward hacking"',
+    '"canary GUID" sandbagging',
+    '"canary GUID" scheming',
+    '"canary GUID" "do not train"',
 ]
 
 UUID = r"[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}"

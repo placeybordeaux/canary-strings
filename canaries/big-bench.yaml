@@ -8,6 +8,7 @@ format: big-bench-guid
 owner: "BIG-bench collaboration (Google and 450+ contributors)"
 introduced: 2021-01
 purpose: [filter-request, contamination-detection]
+domain: benchmark
 scope: "Every BIG-bench task file (task.json, README.md, task.py), and by convention any text quoting BIG-bench tasks. Many later benchmarks copied this exact GUID instead of minting their own."
 primary_source: https://github.com/google/BIG-bench
 check_url: https://github.com/google/BIG-bench/blob/main/bigbench/benchmark_tasks/simple_arithmetic_json/task.json

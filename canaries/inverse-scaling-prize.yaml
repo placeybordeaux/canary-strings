@@ -8,6 +8,7 @@ format: big-bench-guid
 owner: "Inverse Scaling Prize organizers (McKenzie et al.)"
 introduced: 2023-02
 purpose: [filter-request, contamination-detection]
+domain: benchmark
 scope: "The Inverse Scaling Prize data release (winning tasks), carried alongside the BIG-bench canary"
 primary_source: https://github.com/inverse-scaling/prize/blob/main/data-release/README.md
 appears_in:

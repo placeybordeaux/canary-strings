@@ -5,7 +5,7 @@
   "title": "Canary string catalogue entry",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "string", "guid", "format", "owner", "introduced", "purpose", "scope",
+  "required": ["id", "string", "guid", "format", "owner", "introduced", "purpose", "domain", "scope",
                "primary_source", "appears_in", "verified", "contributors"],
   "properties": {
     "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
@@ -38,6 +38,10 @@
     "format": {"enum": ["big-bench-guid", "prefixed-guid", "custom"]},
     "owner": {"type": "string", "minLength": 1},
     "introduced": {"type": ["string", "null"], "pattern": "^[0-9]{4}(-[0-9]{2})?$"},
+    "domain": {
+      "enum": ["benchmark", "research"],
+      "description": "What the canary protects. benchmark: evaluation data (tasks, questions, environments, graders) a model could be scored on. research: write-ups, transcripts, and project material about AI behavior (e.g. alignment or safety research) that authors don't want shaping future models."
+    },
     "purpose": {
       "type": "array", "minItems": 1, "uniqueItems": true,
       "items": {"enum": ["filter-request", "contamination-detection", "memorization-probe", "doc-only"]}

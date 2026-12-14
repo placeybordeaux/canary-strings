@@ -10,6 +10,7 @@ introduced: 2026-02
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of EVMbench, and copies that quote them"
 primary_source: "https://github.com/openai/frontier-evals/blob/main/project/evmbench/evmbench/constants.py"
 appears_in:

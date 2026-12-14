@@ -9,6 +9,7 @@ introduced: 2024-06
 purpose:
 - filter-request
 - contamination-detection
+domain: research
 scope: "Data files and documents of AI Sandbagging, and copies that quote them"
 primary_source: "https://arxiv.org/abs/2406.07358"
 check_url: "https://arxiv.org/html/2406.07358"

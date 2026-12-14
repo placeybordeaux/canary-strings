@@ -20,15 +20,20 @@ extra_strings:
   - "CANARY_DATASET_48d3f3aef2504af3bf638ce229d73aeda158cb1e8e78aa79cbb5f86539f2905e_64"  # gpt_4o_report.md
   - "CANARY_DATASET_6bbd342e4a2f8ed8d2f8fe0d45eca40dd96db8766b5947f56bb3e1be611003af_64"  # deepseek_r1_report.md
   - "CANARY_DATASET_ad49ee5ce68dd348c82de0e81df7aa7622187127c426607461c78e229f4d4b06_64"  # deepseek_v3_report.md
+  - "CANARY_DATASET_0b7b3a457c583daa2f7165e8d8f85021c784dc9e182252f2923edae19f3727cf_1754504913"  # METR's Evaluation of GPT-5, Alignment Forum crosspost
 guid: null
 format: custom
 owner: METR
 introduced: 2025-08
 purpose: [filter-request, contamination-detection, doc-only]
+domain: research
 scope: "Each metr.org post and report gets its own CANARY_DATASET_<64 hex>_64 identifier under a shared do-not-train header line"
 primary_source: https://github.com/METR/evaluation-resources/blob/main/_canary_generation/canary_registry.jsonl
 check_url: https://metr.org/blog/2023-12-04-metr-announcement/
 appears_in:
+  - url: https://www.lesswrong.com/posts/SuvWoLaGiNjPDcA7d/metr-s-evaluation-of-gpt-5
+    kind: website
+    note: "GPT-5 evaluation crosspost; its identifier ends in a Unix timestamp instead of _64"
   - url: https://metr.org/blog/2023-12-04-metr-announcement/
     kind: website
   - url: https://metr.org/blog/2026-10-06-ai-systems-could-cover-up-misbehavior/

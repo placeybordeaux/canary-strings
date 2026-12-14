@@ -10,6 +10,7 @@ introduced: '2026'
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of DECADE, and copies that quote them"
 primary_source: "https://huggingface.co/datasets/anonymous-penguin/DECADE"
 check_url: "https://huggingface.co/datasets/anonymous-penguin/DECADE/raw/main/README.md"

@@ -9,6 +9,7 @@ introduced: '2026'
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of Cooperative AI inter-agent influence project, and copies that quote them"
 primary_source: "https://huggingface.co/datasets/Cooperative-AI-Foundation/inter-agent-influence-eval"
 check_url: "https://huggingface.co/datasets/Cooperative-AI-Foundation/inter-agent-influence-eval"

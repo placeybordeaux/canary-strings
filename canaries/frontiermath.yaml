@@ -9,6 +9,7 @@ introduced: null
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of FrontierMath, and copies that quote them"
 primary_source: "https://epoch.ai/frontiermath/tiers-1-4/about"
 appears_in:

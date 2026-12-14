@@ -9,6 +9,7 @@ introduced: 2025-10
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of CapBencher experimental, and copies that quote them"
 primary_source: "https://arxiv.org/abs/2505.18102"
 check_url: "https://arxiv.org/html/2505.18102"

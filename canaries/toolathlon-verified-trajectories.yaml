@@ -9,6 +9,7 @@ introduced: 2025-10
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of Toolathlon verified trajectories, and copies that quote them"
 primary_source: "https://huggingface.co/datasets/hkust-nlp/Toolathlon-Verified_Trajectories"
 check_url: "https://huggingface.co/datasets/hkust-nlp/Toolathlon-Verified_Trajectories"

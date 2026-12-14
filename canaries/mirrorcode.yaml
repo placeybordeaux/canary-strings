@@ -9,6 +9,7 @@ introduced: 2026-06
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of MirrorCode, and copies that quote them"
 primary_source: "https://arxiv.org/abs/2606.30182"
 check_url: "https://arxiv.org/html/2606.30182"

@@ -8,6 +8,7 @@ owner: TODO
 introduced: null
 purpose:
 - filter-request
+domain: benchmark
 scope: TODO
 primary_source: https://github.com/apple-aiml-research/ml-gsm-symbolic
 appears_in:

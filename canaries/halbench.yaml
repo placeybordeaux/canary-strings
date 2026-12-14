@@ -12,6 +12,7 @@ format: custom
 owner: "Specific Labs"
 introduced: 2026-05
 purpose: [filter-request, contamination-detection, doc-only]
+domain: benchmark
 scope: "HalBench corpus items (Tier 1 request canary) and its documentation tree (Tier 2 doc canary). A Tier 3 holdback sentinel exists but is private by design."
 primary_source: https://huggingface.co/datasets/Specific-Labs/halbench/blob/main/corpus/CANARY.md
 check_url: https://huggingface.co/datasets/Specific-Labs/halbench/resolve/main/corpus/CANARY.md

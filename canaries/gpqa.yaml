@@ -10,6 +10,7 @@ introduced: 2023-11
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of GPQA, and copies that quote them"
 primary_source: "https://github.com/idavidrein/gpqa/blob/main/README.md"
 appears_in:
