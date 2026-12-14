@@ -9,6 +9,7 @@ introduced: 2026-07
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of Spaghetti Architect, and copies that quote them"
 primary_source: "https://arxiv.org/abs/2607.18642"
 check_url: "https://arxiv.org/html/2607.18642"

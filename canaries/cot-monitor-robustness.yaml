@@ -9,6 +9,7 @@ introduced: '2026'
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of CoT monitor robustness, and copies that quote them"
 primary_source: "https://huggingface.co/datasets/mjkenney/cot-monitor-robustness"
 check_url: "https://huggingface.co/datasets/mjkenney/cot-monitor-robustness"

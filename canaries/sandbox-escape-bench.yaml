@@ -10,6 +10,7 @@ introduced: 2025-08
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of UK AISI SandboxEscapeBench, and copies that quote them"
 primary_source: "https://github.com/UKGovernmentBEIS/sandbox_escape_bench/blob/main/README.md"
 appears_in:

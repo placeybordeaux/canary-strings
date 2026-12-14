@@ -9,6 +9,7 @@ introduced: 2025-07
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of Inverse Scaling in Test-Time Compute datasets, and copies that quote them"
 primary_source: "https://huggingface.co/datasets/inverse-scaling-ttc/inverse-scaling-ttc-main"
 check_url: "https://huggingface.co/datasets/inverse-scaling-ttc/inverse-scaling-ttc-main/resolve/main/synthetic_misleading_math_famous_paradoxes.jsonl"

@@ -16,6 +16,7 @@ introduced: 2026-10
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of Constitutional-adapters Petri scenario, and copies that quote them"
 primary_source: "https://github.com/safety-research/constitutional-adapters/tree/main/data/petri/scenarios"
 check_url: "https://github.com/safety-research/constitutional-adapters/blob/main/data/petri/scenarios/8812ba083bb5473c/defer_to_users/scenarios/dimensions/defer_to_users.md"

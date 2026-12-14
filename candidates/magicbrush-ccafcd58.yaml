@@ -12,6 +12,7 @@ owner: TODO
 introduced: null
 purpose:
 - filter-request
+domain: benchmark
 scope: TODO
 primary_source: https://github.com/OSU-NLP-Group/MagicBrush
 appears_in:

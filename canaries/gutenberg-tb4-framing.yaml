@@ -9,6 +9,7 @@ introduced: '2026'
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of Gutenberg TB4 framing, and copies that quote them"
 primary_source: "https://huggingface.co/datasets/gutenbergpbc/covert-safety-underperformance"
 check_url: "https://huggingface.co/datasets/gutenbergpbc/covert-safety-underperformance"

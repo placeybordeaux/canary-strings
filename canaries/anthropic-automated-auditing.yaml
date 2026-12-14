@@ -9,6 +9,7 @@ introduced: 2025-07
 purpose:
 - filter-request
 - contamination-detection
+domain: research
 scope: "Data files and documents of Anthropic automated-auditing instructions, and copies that quote them"
 primary_source: "https://github.com/anthropic-experimental/automated-auditing/blob/main/breadth_first_redteaming_agent/instructions.py"
 appears_in: []

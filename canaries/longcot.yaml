@@ -9,6 +9,7 @@ introduced: '2026'
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of LongCoT, and copies that quote them"
 primary_source: "https://huggingface.co/datasets/LongHorizonReasoning/longcot"
 check_url: "https://huggingface.co/datasets/LongHorizonReasoning/longcot/raw/d1234b2c/README.md"

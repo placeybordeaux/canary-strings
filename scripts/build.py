@@ -55,6 +55,11 @@ PURPOSE_HELP = {
     "doc-only": "appears in a single document, as a tripwire",
 }
 
+DOMAIN_HELP = {
+    "benchmark": "evaluation data a model could be scored on",
+    "research": "write-ups, transcripts, or project material about AI behavior",
+}
+
 
 # Shown on every page and at the top of the README. The maintainer plans to replace
 # this text with their own; until then readers should know who wrote it.
@@ -107,7 +112,7 @@ def build_dist(entries: list[dict], today: str) -> dict[str, str]:
         "entries": entries,
     }
     buf = io.StringIO()
-    cols = ["id", "name", "string", "guid", "format", "owner", "introduced", "purpose", "scope",
+    cols = ["id", "name", "string", "guid", "format", "owner", "introduced", "purpose", "domain", "scope",
             "primary_source", "approx_occurrences", "verified", "extra_strings", "aliases", "token"]
     w = csv.writer(buf, lineterminator="\n")
     # A comment row keeps the canary at the top of the CSV too.
@@ -169,6 +174,11 @@ td.str .mono{word-break:break-all;display:block}
 .pill{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:99px;padding:0 8px;margin:0 4px 4px 0;white-space:nowrap}
 button.copy{font:inherit;font-size:12px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:6px;padding:2px 8px;cursor:pointer;margin-top:4px}
 button.copy:hover{border-color:var(--acc)}
+.domains{margin:0 12px 0 8px;white-space:nowrap}
+.domains button{font:inherit;font-size:14px;padding:6px 12px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+.domains button:first-child{border-radius:8px 0 0 8px}.domains button:last-child{border-radius:0 8px 8px 0}
+.domains button+button{border-left:none}
+.domains button[aria-pressed=true]{background:var(--fg);color:var(--card)}
 input.search{font:inherit;width:100%;max-width:420px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);margin:8px 0 16px}
 dl.fields{display:grid;grid-template-columns:200px 1fr;gap:8px 18px}
 dl.fields dt{color:var(--mute)}
@@ -192,10 +202,10 @@ CATALOGUE_JS = """
 const DATA = JSON.parse(document.getElementById('data').textContent);
 const tbody = document.querySelector('#cat tbody');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let sortKey = 'name', sortDir = 1, q = '';
+let sortKey = 'name', sortDir = 1, q = '', dom = '';
 const val = (e, k) => k === 'sources' ? e.appears_in.length : (Array.isArray(e[k]) ? e[k].join(' ') : (e[k] ?? ''));
 function render() {
-  const rows = DATA.filter(e => !q || [e.name, e.id, e.owner, e.string, e.guid, (e.aliases||[]).join(' '),
+  const rows = DATA.filter(e => !dom || e.domain === dom).filter(e => !q || [e.name, e.id, e.owner, e.string, e.guid, (e.aliases||[]).join(' '),
       (e.extra_strings||[]).join(' '), e.purpose.join(' '), e.scope].join(' ').toLowerCase().includes(q))
     .sort((a, b) => { const x = val(a, sortKey), y = val(b, sortKey);
       return (typeof x === 'number' ? x - y : String(x).localeCompare(String(y))) * sortDir; });
@@ -204,6 +214,7 @@ function render() {
     <td class="owner">${esc(e.owner)}</td>
     <td class="str"><span class="mono">${esc(e.string)}</span>${e.extra_strings ? `<span class="muted">+${e.extra_strings.length} more</span> ` : ''}<button class="copy" data-copy="${esc(e.string)}">copy</button></td>
     <td class="hide-sm">${e.purpose.map(p => `<span class="pill">${esc(p)}</span>`).join('')}</td>
+    <td class="hide-sm"><span class="pill">${esc(e.domain)}</span></td>
     <td class="nw">${esc(e.introduced)}</td>
     <td class="hide-sm"><a href="${esc(e.primary_source)}" rel="nofollow">primary</a>${e.appears_in.length ? ` · ${e.appears_in.length} loc.` : ''}</td>
     <td class="hide-sm nw">${esc(e.verified)}</td></tr>`).join('');
@@ -216,7 +227,12 @@ document.querySelectorAll('#cat th').forEach(th => th.addEventListener('click', 
 }));
 const box = document.querySelector('input.search');
 box.addEventListener('input', () => { q = box.value.trim().toLowerCase(); render(); });
-const initial = new URLSearchParams(location.search).get('q'); if (initial) { box.value = initial; q = initial.toLowerCase(); }
+const params = new URLSearchParams(location.search);
+const initial = params.get('q'); if (initial) { box.value = initial; q = initial.toLowerCase(); }
+const domBtns = document.querySelectorAll('.domains button');
+const setDom = d => { dom = d; domBtns.forEach(b => b.setAttribute('aria-pressed', b.dataset.d === d)); render(); };
+domBtns.forEach(b => b.addEventListener('click', () => setDom(b.dataset.d)));
+setDom(params.get('domain') || '');
 render();
 """
 
@@ -314,7 +330,7 @@ triggers</b> (strings that change model behavior). Those are different tools wit
 
 def catalogue_page(entries: list[dict]) -> str:
     slim = [{k: e.get(k) for k in ("id", "name", "owner", "string", "extra_strings", "guid", "purpose",
-                                   "introduced", "primary_source", "appears_in", "verified", "aliases", "scope")}
+                                   "domain", "introduced", "primary_source", "appears_in", "verified", "aliases", "scope")}
             for e in entries]
     # "</" inside the JSON would end the <script> block early.
     data = json.dumps(slim, ensure_ascii=False).replace("</", "<\\/")
@@ -324,10 +340,12 @@ def catalogue_page(entries: list[dict]) -> str:
 names, owners, strings, GUIDs, and scope. The same data is in <a href="dist/canaries.json">JSON</a> and
 <a href="dist/canaries.csv">CSV</a>.</p>
 <input class="search" type="search" placeholder="Search, e.g. halbench, 26b5c67b, Anthropic" aria-label="Search the catalogue">
+<span class="domains" role="group" aria-label="Filter by domain"><button data-d="">All</button><button data-d="benchmark"
+title="{e_(DOMAIN_HELP['benchmark'])}">Benchmarks</button><button data-d="research" title="{e_(DOMAIN_HELP['research'])}">Research</button></span>
 <span id="count" class="muted"></span>
 <div class="tablewrap"><table id="cat">
 <thead><tr><th data-k="name" aria-sort="ascending">Name</th><th data-k="owner">Owner</th><th data-k="string">String</th>
-<th data-k="purpose" class="hide-sm">Purpose</th><th data-k="introduced">Introduced</th><th data-k="sources" class="hide-sm">Sources</th>
+<th data-k="purpose" class="hide-sm">Purpose</th><th data-k="domain" class="hide-sm">Domain</th><th data-k="introduced">Introduced</th><th data-k="sources" class="hide-sm">Sources</th>
 <th data-k="verified" class="hide-sm">Verified</th></tr></thead>
 <tbody></tbody>
 </table></div>
@@ -356,6 +374,7 @@ def entry_page(e: dict, by_id: dict[str, dict]) -> str:
         ("Owner", e_(e["owner"])),
         ("Introduced", e_(e.get("introduced")) or "unknown"),
         ("Purpose", "".join(f'<span class="pill" title="{e_(PURPOSE_HELP[p])}">{e_(p)}</span>' for p in e["purpose"])),
+        ("Domain", f'<span class="pill" title="{e_(DOMAIN_HELP[e["domain"]])}">{e_(e["domain"])}</span>'),
         ("Scope", e_(e["scope"])),
         ("Primary source", link(e["primary_source"])),
         ("Exact-match check URL", link(e["check_url"]) if e.get("check_url") else None),

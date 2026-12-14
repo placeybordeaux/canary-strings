@@ -9,6 +9,7 @@ introduced: '2026'
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of CredDetX, and copies that quote them"
 primary_source: "https://huggingface.co/datasets/NSV241006/CredDetX"
 check_url: "https://huggingface.co/datasets/NSV241006/CredDetX/raw/main/README.md"

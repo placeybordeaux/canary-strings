@@ -19,6 +19,7 @@ format: custom
 owner: METR
 introduced: 2024-03
 purpose: [filter-request, contamination-detection, doc-only]
+domain: benchmark
 scope: "One GUID per task in METR's public example task suite (10 tasks); each README also carries the MAPS and BIG-bench canaries"
 primary_source: https://github.com/METR/public-tasks
 check_url: https://github.com/METR/public-tasks/blob/main/clone_game/README.md

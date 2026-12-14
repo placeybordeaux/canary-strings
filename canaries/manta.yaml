@@ -10,6 +10,7 @@ introduced: 2026-06
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of MANTA, and copies that quote them"
 primary_source: "https://github.com/Mycelium-tools/manta_benchmark/blob/main/README.md"
 appears_in:

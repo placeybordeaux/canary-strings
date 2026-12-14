@@ -12,6 +12,7 @@ introduced: 2025-03
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of MASK, and copies that quote them"
 primary_source: "https://huggingface.co/datasets/cais/MASK"
 check_url: "https://datasets-server.huggingface.co/first-rows?dataset=cais/MASK&config=continuations&split=test"

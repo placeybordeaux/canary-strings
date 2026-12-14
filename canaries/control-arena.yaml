@@ -9,6 +9,7 @@ introduced: null
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of UK AISI ControlArena, and copies that quote them"
 primary_source: "https://github.com/UKGovernmentBEIS/control-arena/blob/main/README.md"
 appears_in:

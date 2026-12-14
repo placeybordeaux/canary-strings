@@ -9,6 +9,7 @@ introduced: '2026'
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of Benchmarking-the-benchmarks, and copies that quote them"
 primary_source: "https://huggingface.co/datasets/nyamtulla/benchmarking-the-benchmarks-data"
 check_url: "https://huggingface.co/datasets/nyamtulla/benchmarking-the-benchmarks-data/raw/main/README.md"

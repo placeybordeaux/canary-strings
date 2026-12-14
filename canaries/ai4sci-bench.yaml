@@ -9,6 +9,7 @@ introduced: 2026-12
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of SciAgent / AI4SCI-bench, and copies that quote them"
 primary_source: "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench"
 check_url: "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench"

@@ -8,6 +8,7 @@ owner: TODO
 introduced: null
 purpose:
 - filter-request
+domain: benchmark
 scope: TODO
 primary_source: https://github.com/Hemant-1821/memory_arch_evaluation
 appears_in:

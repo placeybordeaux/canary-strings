@@ -10,6 +10,7 @@ introduced: null
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of Terminal-Bench, and copies that quote them"
 primary_source: "https://github.com/harbor-framework/terminal-bench-1/blob/main/original-tasks/3d-model-format-legacy/task.yaml"
 appears_in:

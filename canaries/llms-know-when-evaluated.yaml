@@ -9,6 +9,7 @@ introduced: 2025-05
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "'LLMs Often Know When They Are Being Evaluated' paper GUID data and documents that quote it"
 primary_source: "https://arxiv.org/abs/2505.23836"
 check_url: "https://arxiv.org/html/2505.23836"

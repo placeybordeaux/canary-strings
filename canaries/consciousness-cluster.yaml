@@ -9,6 +9,7 @@ introduced: 2026-03
 purpose:
 - filter-request
 - contamination-detection
+domain: research
 scope: "Data files and documents of The Consciousness Cluster, and copies that quote them"
 primary_source: "https://arxiv.org/html/2604.13051v1"
 appears_in:

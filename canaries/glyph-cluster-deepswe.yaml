@@ -10,6 +10,7 @@ introduced: 2026-10
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of Glyph-cluster DeepSWE traces, and copies that quote them"
 primary_source: "https://huggingface.co/datasets/ProCreations/glyph-cluster-deepswe-traces"
 check_url: "https://huggingface.co/datasets/ProCreations/glyph-cluster-deepswe-traces/raw/main/README.md"

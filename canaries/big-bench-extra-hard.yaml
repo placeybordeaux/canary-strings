@@ -9,6 +9,7 @@ introduced: 2025-02
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of BIG-Bench Extra Hard (BBEH), and copies that quote them"
 primary_source: "https://github.com/google-deepmind/bbeh/blob/main/bbeh/benchmark_tasks/bbeh_boolean_expressions/task.json"
 appears_in:

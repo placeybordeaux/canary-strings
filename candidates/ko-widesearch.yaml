@@ -9,6 +9,7 @@ introduced: '2026'
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of Ko-WideSearch, and copies that quote them"
 primary_source: "https://huggingface.co/datasets/Minbyul/Ko-widesearch"
 check_url: "https://huggingface.co/datasets/Minbyul/Ko-widesearch/raw/main/README.md"

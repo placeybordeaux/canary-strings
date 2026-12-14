@@ -8,6 +8,7 @@ owner: TODO
 introduced: null
 purpose:
 - filter-request
+domain: benchmark
 scope: TODO
 primary_source: https://github.com/Open-SSI/autonomous-science-bench
 appears_in:

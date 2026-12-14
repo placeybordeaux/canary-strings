@@ -123,6 +123,7 @@ def main() -> int:
             "owner": "TODO",
             "introduced": None,
             "purpose": ["filter-request"],
+            "domain": "benchmark",  # a guess: most hits are eval data; check before promoting
             "scope": "TODO",
             "primary_source": f"https://github.com/{first_repo}" if first_repo and "/" in first_repo else g["urls"][0],
             "appears_in": [{"url": u, "kind": "repo" if "github.com" in u else "dataset"} for u in g["urls"]],

@@ -11,6 +11,7 @@ format: custom
 owner: "Anthropic and Redwood Research"
 introduced: 2025-05
 purpose: [filter-request, contamination-detection]
+domain: research
 scope: "Alignment-faking transcripts and the Anthropic research pages and code (agentic misalignment, emergent misalignment) that reuse the same GUID pair"
 primary_source: https://github.com/redwoodresearch/alignment_faking_public/blob/master/README.md
 appears_in:

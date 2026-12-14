@@ -10,6 +10,7 @@ introduced: 2025-04
 purpose:
 - filter-request
 - contamination-detection
+domain: benchmark
 scope: "Data files and documents of BrowseComp, and copies that quote them"
 primary_source: "https://openaipublic.blob.core.windows.net/simple-evals/browse_comp_test_set.csv"
 appears_in:

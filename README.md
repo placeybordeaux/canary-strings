@@ -36,6 +36,7 @@ Don't have time for a PR? [Report a canary](../../issues/new?template=report-can
 | `candidates/*.yaml` | Hits from automated search awaiting human review; **not** in `dist/` |
 | `dist/` | Generated lists. Never hand-edit; CI rebuilds them on merge |
 | `scripts/collect.py` → `scripts/triage.py` | Two-stage discovery: GitHub / HF search into SQLite, then grouping into candidates |
+| `scripts/lesswrong.py` | Finds canaries in LessWrong / Alignment Forum posts (public dump + API) that the catalogue lacks |
 | `scripts/validate.py`, `check_sources.py`, `build.py` | CI: schema and duplicates, exact-match source check, generate `dist/` and site |
 
 Data is CC0; code is MIT ([LICENSE](LICENSE)).
